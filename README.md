@@ -142,7 +142,7 @@ Python is the best tool for this. It uses the standard `calendar` library to cal
 You can run this in any Python environment. It creates a single-page PDF with five horizontal rows (one for each month).
 
 ```python
-# V1
+V1
 ```
 
 ### Why this fits your workflow:
@@ -177,7 +177,7 @@ To fix this, simply **rename your file** to something like `summer_gen.py` and *
 Once you’ve renamed it, here is a refined version of the script. I’ve cleaned up the logic to ensure the grid doesn't overlap and added a "Monday Start" option, which often helps with visualizing the week as a continuous block.
 
 ```python
-V1.1
+V1.1 (did not see/use)
 ```
 
 ### What this gives you:
